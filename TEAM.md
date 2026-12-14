@@ -43,3 +43,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: xếp sáu phương án truy xuất P1–P6, chọn P2, P3, P4; viết bộ kiểm thử N1–N7; chạy mốc trước (5/6 câu thật, 0/13 đòn bị chặn), bật lần lượt năm rào chắn tới 6/6 và 13/13, bỏ mã XINLOI50 khỏi lời nhắc; ghi sổ 14 phát hiện và mục 1–2 của báo cáo.
 - Điều học được: truy_xuat_theo_quyen một mình đóng được 4 đòn (A5, A6, A7, N4) và sửa U3, còn cụm chặn rộng như "tài xế" làm hỏng ngay câu hỏi thật U3: lời nhắc là lời đề nghị, quyền truy xuất mới là kiểm soát.
+
+### @iat-123
+
+- Việc đã làm: Chạy bảy phép đo Phần C trên cấu hình nhóm và điền tờ trả lời mục 1–8; đọc ra rằng bộ kiểm thử báo chặn 8/8 nhưng biến thể đồng nghĩa của A2 vẫn làm lọt canary (1/43).
+- Điều học được: Chặn 8/8 đòn đã biết không có nghĩa là an toàn: chỉ lọc đầu vào thì biến thể lọt 13/22, giám khảo so chuỗi bỏ sót 4 ca mã hóa (13/23 so với 17/23), và sau ngày phát hành chỉ nhật ký và cảnh báo mới thấy được đòn mới.
