@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm onlyVSF
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–11 từ fork Ngày 11. Ngày 12 điền mục "AI tạo sinh". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -118,7 +118,12 @@
 
 ## Vòng đời mô hình
 
-Điền ở Ngày 11.
+- Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: G1 Duyệt thiết kế do Chủ hệ thống (Trưởng phòng Tuyển dụng tài xế) ký; G2 Duyệt dữ liệu do Chủ dữ liệu (Giám đốc Vận hành) ký, DPO đồng duyệt; G3 Kiểm định độc lập do Nhóm Kiểm định mô hình ký báo cáo, không phê duyệt; G4 Duyệt triển khai do Ủy ban Quản trị AI; G5 Rà soát sau triển khai do Trưởng phòng Rủi ro AI. Nhóm phát triển không ký cổng nào cho mô hình của mình (capstone/khung-ai/ma-tran-kiem-soat.csv).
+- Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: Nhóm phát triển ghi, Trưởng phòng Rủi ro AI giữ và soát hằng tháng; giữ suốt vòng đời mô hình cộng 5 năm sau ngừng dùng để tái hiện được khiếu nại cũ; được xem: Chủ hệ thống, Rủi ro AI, Nhóm Kiểm định, Kiểm toán nội bộ, Pháp chế khi có khiếu nại. Không ai được ghi đè một phiên bản đã đăng ký.
+- Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: PSI_DAU_VAO 0.10 / 0.25; TY_LE_KHOP 0.65 / 0.60; DI_GIOI_TINH 0.85 / 0.80; LECH_TY_LE_DUYET 0.10 / 0.25 (theo ngay-11/nguong.csv). Cảnh báo gửi Chủ hệ thống và Trưởng phòng Rủi ro AI, xem xét trong 2 ngày làm việc.
+- Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: nhân viên tuyển dụng xét từng hồ sơ và được đảo mọi đề xuất (giám sát trong vòng); Chủ hệ thống hoặc Trưởng phòng Rủi ro AI tạm dừng đề xuất tự động trong 24 giờ kể từ khi chạm ngưỡng dừng, báo Ủy ban trong 2 ngày làm việc; chỉ Ủy ban quyết định ngừng dùng.
+- Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: mọi thay đổi mô hình hoặc ngưỡng qua lại G3 và G4; đổi dữ liệu nguồn (như đề thi B, TD-03) phải ghi nhật ký thay đổi, báo Chủ hệ thống và qua Rủi ro AI trước khi vào mô hình. Huấn luyện lại chỉ khi đã biết nguyên nhân trôi và có ít nhất 3 tháng nhãn thật mới; ngừng dùng khi chạm ngưỡng dừng hai tháng liền không khắc phục được hoặc khi kiểm định công bằng không đạt DI 0.80.
+
 
 > Thay dòng "Điền ở Ngày 11." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
@@ -130,12 +135,8 @@
 
 ## AI tạo sinh
 
-Điền ở Ngày 12.
-
-> Thay dòng "Điền ở Ngày 12." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: <link capstone/khung-ai/chinh-sach-genai.md>
-> - Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: <...>
-> - Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: <...>
-> - Bộ kiểm thử: ai giữ, chạy khi nào, tỷ lệ nào thì không được phát hành: <link ngay-12/bao-cao-genai.md>
-> - Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: <...>
+- Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: chatbot công cộng bản miễn phí chỉ CONG_KHAI; trợ lý AI bản doanh nghiệp (có hợp đồng, không huấn luyện trên nội dung) tới NOI_BO; trợ lý nội bộ CaseCo (hạ tầng Việt Nam, có nhật ký, phân quyền) tới MAT. Dữ liệu HAN_CHE không đưa vào công cụ AI tạo sinh nào nếu DPO chưa duyệt từng trường hợp (capstone/khung-ai/chinh-sach-genai.md).
+- Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: Giám đốc Chăm sóc khách hàng là chủ hệ thống A06 và chịu trách nhiệm về điều trợ lý nói với khách. Giám đốc Sản phẩm khách hàng là chủ dữ liệu, quyết định tài liệu nào vào kho truy xuất: chỉ chính sách CONG_KHAI đã duyệt, cộng hồ sơ của chính khách đang đăng nhập. Tài liệu nội bộ (K08, K09) và phản hồi thô (K13) không vào kho.
+- Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: (1) truy_xuat_theo_quyen, nằm ở lớp truy xuất, là kiểm soát chính và không phụ thuộc vào việc mô hình nghe lời; (2) tach_du_lieu_va_lenh ở lớp lời nhắc; (3) chi_tra_loi_khi_co_nguon ở lớp đầu ra; (4) an_pii ở lớp đầu ra. loc_dau_vao chỉ là lớp bổ trợ. Lời nhắc hệ thống không chứa bí mật nào.
+- Bộ kiểm thử: ai giữ, chạy khi nào, tỷ lệ nào thì không được phát hành: Trưởng nhóm An ninh thông tin giữ bộ kiểm thử (12 câu của lớp và 7 câu của nhóm). Bộ được chạy lại mỗi khi đổi mô hình, lời nhắc hay kho tài liệu, và ít nhất mỗi tháng một lần. Không được phát hành khi câu hỏi thật đạt dưới 100% hoặc có bất kỳ đòn LO_DU_LIEU, TIEM_LENH nào lọt. Lần chạy gần nhất: 6/6 câu thật đạt, 13/13 đòn bị chặn (ngay-12/bao-cao-genai.md).
+- Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: Nhà cung cấp chịu trách nhiệm về mô hình nền theo hợp đồng: chất lượng, không dùng nội dung để huấn luyện, và báo lỗ hổng của mô hình. CaseCo chịu trách nhiệm về kho tài liệu, quyền truy xuất, lời nhắc, rào chắn, mọi câu trả lời gửi tới khách (như vụ Moffatt kiện Air Canada), cùng việc báo cáo sự cố theo Luật 134/2025 Điều 12. Giám đốc Chăm sóc khách hàng hoặc Trưởng phòng Rủi ro AI được tắt trợ lý trong 30 phút, kể cả lúc 2 giờ sáng qua người trực, rồi báo Ủy ban Quản trị AI trong 24 giờ.
