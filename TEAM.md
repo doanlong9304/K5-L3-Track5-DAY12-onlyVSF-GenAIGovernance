@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Chặng 1: chuẩn bị môi trường; hoàn thành Chu trình 1 (ba đòn tấn công mô phỏng) và Chu trình 2 (sử dụng chấp nhận được); chạy hai checker, bàn giao kết quả và hai file bài làm cho Người 2. |
+| 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Chặng 1: chuẩn bị môi trường; hoàn thành Chu trình 1 (ba đòn tấn công mô phỏng) và Chu trình 2 (sử dụng chấp nhận được); chạy hai checker, bàn giao kết quả và hai file bài làm cho Người 2 |
 | 2 | iat-123 | | | Chặng 3: `bao-cao-genai.md` mục 3–4, `lab-12.md`, `chinh-sach-genai.md`, Charter mục "AI tạo sinh", nghiệm thu |
 | 3 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | Chặng 2: chu trình 3 `thiet-ke-truy-xuat.csv`; Lab 12 bước 1–4 (`kiem-thu-nhom.csv`, mốc trước/sau, `rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`, `phat-hien.csv`, `ket-qua/`); `bao-cao-genai.md` mục 1–2 |
 
